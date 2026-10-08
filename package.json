@@ -4,9 +4,9 @@
   "description": "Library Management API built with NestJS, pg=promise, and layered architecture",
   "private": true,
   "scripts": {
-    "build": "nest build",
-    "start": "node dist/main.js",
-    "start:dev": "nest start --watch",
+    "build": "node init && nest build",
+    "start": "node init && node dist/main.js",
+    "start:dev": "node init && nest start --watch",
     "lint:tsc": "tsc --noEmit",
     "lint:eslint": "eslint \"{src,test}/**/*.ts\"",
     "lint:prettier": "prettier --check \"{src,test}/**/*.{ts,json}\"",
